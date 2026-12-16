@@ -1,0 +1,63 @@
+tag,cohort,releases,median_reviews,p90_reviews,pct_ge100,pct_ge1000,pct_under10
+Roguelike,matured,1867,13,402,21.0,4.6,44.6
+Roguelike,recent,1603,0,53,6.6,1.2,70.3
+Roguelite,matured,1732,13,404,20.6,5.0,44.2
+Roguelite,recent,1859,0,54,6.4,0.9,70.3
+Action Roguelike,matured,1350,10,304,16.9,3.9,49.6
+Action Roguelike,recent,1063,0,41,5.7,1.0,74.5
+Roguelike Deckbuilder,matured,223,41,497,38.1,5.4,20.2
+Roguelike Deckbuilder,recent,351,0,59,6.3,0.9,68.9
+Bullet Heaven,matured,115,71,835,43.5,9.6,23.5
+Bullet Heaven,recent,406,0,52,6.9,1.2,70.7
+Card Battler,matured,525,13,364,19.0,4.8,43.4
+Card Battler,recent,511,0,49,6.1,0.4,72.0
+Metroidvania,matured,290,19,455,23.8,5.2,32.4
+Metroidvania,recent,102,0,312,15.7,6.9,55.9
+Souls-like,matured,355,19,1221,26.8,10.7,38.6
+Souls-like,recent,109,0,473,17.4,6.4,56.9
+Precision Platformer,matured,694,0,58,6.1,1.2,57.6
+Precision Platformer,recent,276,0,40,5.4,0.4,74.3
+Cozy,matured,682,34,713,29.8,7.5,27.3
+Cozy,recent,1882,0,59,7.1,1.3,67.3
+Farming Sim,matured,354,22,731,27.4,8.5,36.2
+Farming Sim,recent,285,0,156,11.9,3.2,59.6
+Life Sim,matured,925,30,809,30.6,8.5,31.6
+Life Sim,recent,770,0,130,11.2,2.3,59.7
+Cooking,matured,326,17,457,24.5,4.9,39.9
+Cooking,recent,282,0,255,12.8,4.3,58.2
+City Builder,matured,426,24,971,30.3,9.9,33.8
+City Builder,recent,331,0,121,11.8,1.8,61.6
+Colony Sim,matured,205,20,1316,33.2,12.7,34.1
+Colony Sim,recent,234,0,121,12.0,1.3,62.4
+Automation,matured,446,21,711,27.4,6.7,38.1
+Automation,recent,806,0,107,10.3,2.2,63.0
+Open World Survival Craft,matured,84,144,5031,54.8,26.2,8.3
+Open World Survival Craft,recent,53,18,528,28.3,3.8,35.8
+Tower Defense,matured,546,0,243,14.3,4.4,56.4
+Tower Defense,recent,567,0,59,7.8,1.1,75.8
+Turn-Based Tactics,matured,1015,10,276,17.3,4.2,49.8
+Turn-Based Tactics,recent,875,0,46,5.4,0.8,76.0
+Incremental,matured,1054,12,314,17.5,4.1,47.0
+Incremental,recent,1617,0,98,10.0,1.9,62.2
+Horror,matured,2899,13,261,18.2,3.9,42.7
+Horror,recent,1525,0,84,9.0,1.8,63.0
+Psychological Horror,matured,2103,19,337,21.1,4.7,36.6
+Psychological Horror,recent,1096,0,107,10.2,1.7,59.9
+Puzzle,matured,3950,0,151,13.2,2.2,52.2
+Puzzle,recent,2472,0,44,5.8,1.0,73.1
+Detective,matured,572,13,445,20.6,4.4,43.5
+Detective,recent,347,0,76,7.8,2.0,64.0
+Visual Novel,matured,1449,22,409,23.7,4.9,33.9
+Visual Novel,recent,680,0,107,10.6,1.0,59.1
+Party Game,matured,182,12,315,18.1,4.4,44.0
+Party Game,recent,844,0,30,4.9,0.9,79.9
+Auto Battler,matured,349,20,663,25.5,6.0,36.7
+Auto Battler,recent,550,0,113,10.0,1.1,62.5
+Management,matured,1443,23,809,29.7,8.1,35.9
+Management,recent,1800,0,110,10.6,1.8,63.5
+Sandbox,matured,1165,23,1063,32.2,10.5,35.8
+Sandbox,recent,1244,0,168,14.1,2.7,57.7
+Physics,matured,1746,0,209,14.4,3.6,52.6
+Physics,recent,1654,0,70,8.5,1.8,70.2
+ALL (unique),matured,14478,11,287,17.6,4.2,46.7
+ALL (unique),recent,11777,0,64,7.6,1.3,70.0
